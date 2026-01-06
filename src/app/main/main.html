@@ -1,0 +1,32 @@
+<section class="banner">
+  <img
+    [src]="banner.image"
+    alt="Research Conferences Banner"
+  />
+
+  <div class="overlay"></div>
+
+  <div class="banner-content">
+    <h1>{{ banner.title }}</h1>
+    <p>{{ banner.subtitle }}</p>
+    <button>{{ banner.cta }}</button>
+  </div>
+</section>
+
+<main class="cities-section">
+  <h2>Join our Research Conferences around the Globe!</h2>
+
+<div class="container">
+  <div class="card" *ngFor="let city of cities">
+    <img [src]="city.image" [alt]="city.name">
+    <div class="card-content">
+      <h2>{{ city.name }}</h2>
+      <p>{{ city.description }}</p>
+      <span class="track">{{ city.track }}</span>
+    </div>
+  </div>
+</div>
+</main>
+
+
+

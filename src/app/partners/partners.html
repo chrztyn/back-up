@@ -1,0 +1,53 @@
+<section class="hero">
+  <div class="hero-content">
+    <h1>Our Partners</h1>
+    <p>
+      You can achieve a very impressive effect by using our animated navbar,
+      which is transparent on start, and changes the color after the scroll.
+    </p>
+    <button class="btn">Become a Sponsor</button>
+  </div>
+</section>
+
+<section class="partners-section">
+
+  <h2>Below are our Corporate Partners</h2>
+
+  <table *ngIf="hasPartners(); else noPartners">
+    <thead>
+      <tr>
+        <th>Company</th>
+        <th>Trademark</th>
+        <th>Sponsorship</th>
+        <th>Go to Website</th>
+      </tr>
+    </thead>
+
+    <tbody>
+      <tr *ngFor="let partner of partners">
+        <td>{{ partner.company }}</td>
+
+        <td>
+          <img
+            [src]="partner.logo"
+            [alt]="partner.company + ' logo'"
+            class="logo"
+          />
+        </td>
+
+        <td>{{ partner.sponsorship }}</td>
+
+        <td>
+          <a [href]="partner.website" target="_blank">
+            View website
+          </a>
+        </td>
+      </tr>
+    </tbody>
+  </table>
+
+  <ng-template #noPartners>
+    <p class="no-data">No partners available at the moment.</p>
+  </ng-template>
+
+</section>

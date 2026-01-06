@@ -1,0 +1,82 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap');
+* {
+  font-family: 'Montserrat', sans-serif;
+}
+
+.hero {
+  height: 340px;
+  background-image: url('/org.webp');
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+}
+
+.hero-content {
+  background: rgba(0,0,0,0.55);
+  padding: 2.5rem;
+  text-align: center;
+  border-radius: 8px;
+}
+
+.btn {
+  margin-top: 1rem;
+  padding: 0.6rem 1.6rem;
+  border: 1px solid #fff;
+  background: transparent;
+  color: #fff;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background: #fff;
+  color: #000;
+}
+
+.form-section {
+  max-width: 900px;
+  margin: auto;
+  padding: 3rem 2rem;
+}
+
+form {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 1rem;
+}
+
+label {
+  font-weight: 600;
+}
+
+input {
+  padding: 0.5rem;
+  border: none;
+  border-bottom: 1px solid #ccc;
+}
+
+input:focus {
+  outline: none;
+  border-bottom-color: #000;
+}
+
+.preview {
+  margin-top: 2rem;
+  background: #f9f9f9;
+  padding: 1.5rem;
+  border-radius: 6px;
+}
+
+.form-card {
+  background: #ffffff;
+  padding: 2rem;
+  border-radius: 10px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+  margin-bottom: 2rem;
+}
+
+input {
+  background: transparent;
+}

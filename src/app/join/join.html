@@ -1,0 +1,41 @@
+<section class="hero">
+  <div class="hero-content">
+    <h1>Join Our Mailing List!</h1>
+    <p>
+      Join and meet thousands of academicians around the globe and stay updated!
+    </p>
+
+    <button class="btn" (click)="join()">Click here to JOIN</button>
+  </div>
+</section>
+
+<section class="form-section">
+  <h2>Fill the form below:</h2>
+
+  <div class="form-card">
+    <form>
+
+      <label>Firstname:</label>
+      <input type="text" [(ngModel)]="firstName" name="firstName">
+
+      <label>Lastname:</label>
+      <input type="text" [(ngModel)]="lastName" name="lastName">
+
+      <label>Fullname:</label>
+      <input type="text" [value]="firstName + ' ' + lastName" readonly>
+
+      <label>Email:</label>
+      <input type="email" [(ngModel)]="email" name="email">
+
+      <label>Academic Institution:</label>
+      <input type="text" [(ngModel)]="institution" name="institution">
+
+    </form>
+  </div>
+
+  <div class="preview">
+    <p><strong>Fullname:</strong> {{ firstName }} {{ lastName }}</p>
+    <p><strong>Email:</strong> {{ email }}</p>
+    <p><strong>Academic Institution:</strong> {{ institution }}</p>
+  </div>
+</section>
